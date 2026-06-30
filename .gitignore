@@ -1,0 +1,16 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# SQLite / GPKG temporary locks and journals
+*.gpkg-journal
+*.gpkg-wal
+*.gpkg-shm
+*.db-journal
+*.db-wal
+*.db-shm
+
+# IDE configurations
+.idea/
+.vscode/
